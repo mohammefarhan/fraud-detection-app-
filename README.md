@@ -65,7 +65,7 @@ Typical pipeline used in this app:
 - **Language:** Python  
 - **Frontend:** Streamlit  
 - **ML / Data:** pandas, NumPy, scikit-learn  
-- **Visualization:** matplotlib / seaborn (if used)  
+- **Visualization:** matplotlib / seaborn  
 
 ---
 
