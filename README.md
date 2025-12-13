@@ -56,7 +56,6 @@ Typical pipeline used in this app:
    - Trained model and preprocessing pipeline are saved (e.g., using `joblib` or `pickle`)  
    - Streamlit app loads the saved model for predictions
 
-> 🔧 Adjust this section to match the exact models and techniques you used.
 
 ---
 
