@@ -1,9 +1,9 @@
-numpy
+streamlit
 pandas
+numpy
+scikit-learn
+imbalanced-learn
+joblib
 matplotlib
 seaborn
-scikit-learn
-joblib
-streamlit
-Smote
-imblanced-learn
+
